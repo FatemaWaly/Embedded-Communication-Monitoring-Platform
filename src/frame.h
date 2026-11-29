@@ -11,7 +11,7 @@
 // Sensor type codes
 #define SENSOR_TYPE_TEMP 1
 #define SENSOR_TYPE_HUMID 2
-#define FRAME_OVERHEAD 6
+#define FRAME_OVERHEAD 6u
 
 // One decoded frame
 typedef struct {
